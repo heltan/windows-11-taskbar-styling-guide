@@ -1,8 +1,8 @@
 # Minecraft Hotbar Style for Windows 11 Taskbar Styler
 
-Author: [WasiXGamer](https://github.com/wasixgamer)
+Author: [heltan](https://github.com/heltan) x [WasiXGamer](https://github.com/wasixgamer)(ported from WasiXGamer's Minecraft Hotbar Style)
 
-This theme attempts to make the Windows 11 taskbar look like the Minecraft hotbar.
+This theme gives the Windows 11 taskbar a pastel pink pixel look.
 
 ![Preview](screenshot.png)
 
@@ -52,7 +52,7 @@ The theme styles can also be imported manually. To do that, follow these steps:
 
 ```yaml
 styleConstants:
-  - IconBackground= <ImageBrush Stretch="UniformtoFill" ImageSource="https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/refs/heads/main/Themes/Minecraft%20Hotbar/Assets/hotbar.png" />
+  - IconBackground= <ImageBrush Stretch="UniformtoFill" ImageSource="https://raw.githubusercontent.com/heltan/windows-11-taskbar-styling-guide/refs/heads/main/Themes/PinkPixel/Assets/hotbar.png" />
   - ActiveBackground= <ImageBrush Stretch="UniformtoFill" ImageSource="https://raw.githubusercontent.com/ramensoftware/windows-11-taskbar-styling-guide/refs/heads/main/Themes/Minecraft%20Hotbar/Assets/hotbaractive.png" />
   - // Builds where the tray is an item of the taskbar frame, with a horizontal taskbar. The frame stays at the taskbar's left edge and the repeater at the frame's top left corner there, since Explorer places the tray, its flyouts and the jump lists as if the repeater started there.
   - TrayInFrame=(TrayInFrameWidth==``?0:taskbarDock!=`vertical`)
